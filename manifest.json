@@ -1,0 +1,15 @@
+{
+  "name": "GroupDMNicknames",
+  "description": "Per-group-DM nickname, profile picture, banner, profile colors and About Me. Other people running the plugin see them.",
+  "authors": [
+    {
+      "name": "You",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "hash": "faced9fe03ad6f29fdf0a7ea71b04c8bf15ada6b75461048ef25d0d954565e84",
+  "vendetta": {
+    "icon": "ic_members"
+  }
+}
